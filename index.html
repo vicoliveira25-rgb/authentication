@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,22 +8,29 @@
     <link rel="stylesheet" href="styles/style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
 </head>
+
 <body>
     <main class="card">
-        <section class="panel"></section>
-            <h2>¡Bienvenido!</h2>
-        <section class="form-box"></section>
-            <h1>Crear cuenta», el formulario y el enlace al login</h1>
-            <input type="text" placeholder="Nombre">
-            <input type="text" placeholder="Email">
-            <input type="text" placeholder="Contraseña">
-            <input type="checkbox" id="checkbox">
-            <label for="checkbox">Acepto los términos</label>
-            <button>Registrarse</button>
-        <p>¿Ya tienes cuenta? <a href="login.html">Inicia sesión</a></p>
-        
+        <section class="panel">
+        <h2>¡Bienvenido!</h2>
+        <p>Regístrate para crear tu cuenta</p>
+        </section>
+
+        <section class="form-box">
+        <h1>Crear cuenta</h1>
+        <input class="form-input" type="text" placeholder="Nombre">
+        <input class="form-input" type="email" placeholder="Email">
+        <input class="form-input" type="password" placeholder="Contraseña">
+        <input class="form-checkbox" type="checkbox" id="checkbox">
+        <label for="checkbox">Acepto los términos</label>
+        <button>Registrarse</button>
+        <p class="switch">¿Ya tienes cuenta? <a href="login.html">Inicia sesión</a></p>
+        </section>
+
     </main>
 </body>
+
 </html>
