@@ -101,4 +101,11 @@ h1{
     text-weight: 300;
     color: #888;
     font-size: 14px;
+    display: flex;
+    align-items: center;
+}
+div{
+    display: flex;
+    align-items: center;
+    gap: 10px;
 }

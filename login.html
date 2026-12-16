@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
-    <link rel="stylesheet" href="./styles/style.css">
+    <link rel="stylesheet" href="./styles/login.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
@@ -13,24 +13,21 @@
 <body>
     <main class="login-card">
         <section class="login-form">
-            <h1>Iniciar Sesión</h1>
+            <h1 class="login-title">Iniciar Sesión</h1>
             <form action="login.php" method="POST">
                 <input class="form-input" type="email" name="email" placeholder="Email" required>
                 <input class="form-input" type="password" name="password" placeholder="Contraseña" required>
-                label for="remember">
+                <label for="remember">
                     <input type="checkbox" name="remember" id="remember"> Recuérdame
                 </label>
                 <button type="submit">Entrar</button>
+                <p class="switch">¿No tienes cuenta? <a href="index.html">Regístrate</a></p>
             </form>
         </section>
 
         <section class="login-panel">
-            <h1>Hola de nuevo!</h1>
-            <p>¿No tienes cuenta? <a href="index.html">Regístrate</a></p>
-            <input class="form-input" type="email" placeholder="Email">
-            <input class="form-input" type="password" placeholder="Contraseña">
-            <button>Iniciar sesión</button>
-            <p class="switch">¿No tienes cuenta? <a href="index.html">Regístrate</a></p>
+            <h1 class="loginsecondtitle">Hola de nuevo!</h1>
+            <p class="switch2">Introduce tus datos para iniciar sesión en tu cuenta</p>
         </section>
     
 </body>
